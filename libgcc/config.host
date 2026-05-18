@@ -582,6 +582,14 @@ avr-*-*)
 	    fixed_point=no
 	fi
 	;;
+i[34567]86-*-kairax*)
+	extra_parts="$extra_parts entry.o"
+	tmake_file="$tmake_file i386/t-crtstuff t-crtstuff-pic t-libgcc-pic"
+	;;
+x86_64-*-kairax*)
+	extra_parts="$extra_parts entry.o"
+	tmake_file="$tmake_file i386/t-crtstuff t-crtstuff-pic t-libgcc-pic"
+	;;
 bfin*-elf*)
 	tmake_file="bfin/t-bfin bfin/t-crtlibid bfin/t-crtstuff t-libgcc-pic t-fdpbit"
 	extra_parts="$extra_parts crtbeginS.o crtendS.o crti.o crtn.o crtlibid.o"

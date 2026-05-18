@@ -787,8 +787,8 @@ FREESTANDING_FLAGS
 GLIBCXX_HOSTED_FALSE
 GLIBCXX_HOSTED_TRUE
 glibcxx_compiler_shared_flag
-glibcxx_compiler_pic_flag
-glibcxx_lt_pic_flag
+glibcxx_lt_pic_flag="-prefer-pic"
+glibcxx_compiler_pic_flag="$lt_prog_compiler_pic_CXX"
 OS_IS_DARWIN_FALSE
 OS_IS_DARWIN_TRUE
 enable_static
@@ -20691,7 +20691,7 @@ fi
         ac_has_nanosleep=yes
         ac_has_sched_yield=yes
         ;;
-      freebsd*|netbsd*|dragonfly*|rtems*)
+      freebsd*|netbsd*|dragonfly*|rtems*|kairax*)
         ac_has_clock_monotonic=yes
         ac_has_clock_realtime=yes
         ac_has_nanosleep=yes
